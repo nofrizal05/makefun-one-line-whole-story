@@ -1,4 +1,17 @@
-"""One Line, One Whole Story — a complete tiny story in a single line."""
+"""One Line, One Whole Story — a complete tiny story in a single line.
+
+Story beats, in order:
+1. Setup / kindness: all winter, a night porter lets an old woman
+   sleep free in Room 9 and never asks her name.
+2. Turn: in spring she leaves — not empty-handed, but leaving him
+   the hotel itself.
+3. Reveal / payoff: her note reframes the whole winter — she was
+   the owner all along, and he was the only one who treated her
+   like a guest rather than a burden or a boss.
+
+The line is kept to a single sentence so the kindness, the passing
+season, and the reveal land as one continuous arc.
+"""
 
 from pathlib import Path
 
